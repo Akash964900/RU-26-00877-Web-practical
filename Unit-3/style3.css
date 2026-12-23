@@ -1,0 +1,105 @@
+
+/* Body Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+    color: darkblue;
+    margin-bottom: 30px;
+}
+
+/* Flexbox Container */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+/* Student Card */
+
+.card {
+    background-color: white;
+    width: 350px;
+    padding: 25px;
+    margin: 20px;
+    border: 2px solid #336699;
+    border-radius: 15px;
+    text-align: center;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 4px 12px gray;
+
+    transition: 0.3s;
+}
+
+/* Student Photograph */
+
+.card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid navy;
+    object-fit: cover;
+}
+
+/* Student Name */
+
+.card h2 {
+    color: navy;
+    margin-bottom: 5px;
+}
+
+/* Course Details */
+
+.course {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Information Details */
+
+.details {
+    text-align: left;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Hover Effect */
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px gray;
+    background-color: #f0f8ff;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
