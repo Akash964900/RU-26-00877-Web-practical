@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>College Event Registration</h1>
+        <p>Register yourself for our college event.</p>
+
+        <form>
+
+            <label>Participant Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone"
+                   pattern="[0-9]{10}" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+
+            <label>Event Category:</label>
+            <select name="event" required>
+                <option value="">Select Event</option>
+                <option>Technical</option>
+                <option>Cultural</option>
+                <option>Sports</option>
+            </select>
+
+            <div class="terms">
+                <input type="checkbox" required>
+                I accept the terms and conditions.
+            </div>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
